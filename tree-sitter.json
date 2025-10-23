@@ -1,0 +1,39 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "graphql",
+      "camelcase": "Graphql",
+      "title": "Graphql",
+      "scope": "source.graphql",
+      "file-types": [
+        "graphql"
+      ],
+      "injection-regex": "^graphql$",
+      "class-name": "TreeSitterGraphql"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "AGPLv3",
+    "description": "Graphql syntax",
+    "authors": [
+      {
+        "name": "George Tsopanoglou",
+        "email": "gtsop+github@protonmail.com"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/tree-sitter/tree-sitter-graphql"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}

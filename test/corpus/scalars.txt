@@ -1,0 +1,19 @@
+=======
+Scalars
+=======
+
+Boolean
+Float
+ID
+Int
+String
+
+---
+
+(source_file
+  (scalar)
+  (scalar)
+  (scalar)
+  (scalar)
+  (scalar)
+)

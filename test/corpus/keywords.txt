@@ -1,0 +1,23 @@
+========
+Keywords
+========
+
+enum
+fragment
+mutation
+on
+query
+scalar
+type
+
+---
+
+(source_file
+  (keyword)
+  (keyword)
+  (keyword)
+  (keyword)
+  (keyword)
+  (keyword)
+  (keyword)
+)
